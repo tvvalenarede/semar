@@ -1,1 +1,239 @@
 
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semar Supermercados - Vale do Paraíba</title>
+    <meta name="description" content="Semar Supermercados. Compre online com entrega rápida em todo o Vale do Paraíba.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BANNER DA LOJA -->
+    <a href="https://wa.me/5512999999999?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Semar%20e%20gostaria%20de%20fazer%20um%20pedido" target="_blank" rel="noopener" class="store-banner">
+        <span class="store-banner-tag">🏪 Semar Supermercados</span>
+        <div style="font-size: 2rem; font-weight: 900; color: #fff; text-shadow: 0 4px 10px rgba(0,0,0,0.5);">AS MELHORES OFERTAS DO VALE</div>
+        <span class="store-banner-cta">💬 Pedir agora</span>
+    </a>
+
+    <!-- TOP BAR E CIDADES -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div>🚚 <strong>Entrega em todo Vale do Paraíba</strong> · Pedidos pelo WhatsApp</div>
+            <div class="topbar-right">
+                <a href="https://wa.me/5512999999999" target="_blank">🛒 <span class="hide-mobile">Pedidos: (12) 99999-9999</span></a>
+                <a href="tel:+551236353567">📞 <span class="hide-mobile">Loja: (12) 3635-3567</span></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- BARRA DE CIDADES -->
+    <div class="cities-bar">
+        <div class="cities-inner">
+            <a href="#">📍 São José dos Campos</a>
+            <a href="#">📍 Taubaté</a>
+            <a href="#">📍 Jacareí</a>
+            <a href="#">📍 Pindamonhangaba</a>
+            <a href="#">📍 Guaratinguetá</a>
+            <a href="#">📍 Lorena</a>
+            <a href="#">📍 Cruzeiro</a>
+            <a href="#">📍 Aparecida</a>
+            <a href="#">📍 Cachoeira Paulista</a>
+            <a href="#">📍 Campos do Jordão</a>
+            <a href="#">📍 Caçapava</a>
+            <a href="#">📍 Tremembé</a>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-main">
+            <a href="#" class="logo">
+                <div class="logo-mark">S</div>
+                <div class="logo-text">
+                    <strong>Semar</strong>
+                    <span>Supermercados</span>
+                </div>
+            </a>
+
+            <div class="search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                <input type="text" id="searchInput" placeholder="Buscar arroz, feijão, carnes..." autocomplete="off">
+                <button type="button" id="searchClear" class="search-clear" title="Limpar busca">✕</button>
+            </div>
+
+            <div class="header-actions">
+                <!-- NOVO BOTÃO DE LOGIN -->
+                <button class="icon-btn" id="loginBtn" onclick="abrirLogin()">
+                    <span style="font-size: 1.2rem;">👤</span>
+                    <span id="userNameDisplay" style="font-size: 0.85rem; font-weight: 700; margin-left: 5px;">Entrar</span>
+                </button>
+
+                <button class="cart-btn" id="openCart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="label">Carrinho</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+
+        <nav class="nav-cats">
+            <div class="nav-cats-inner" id="catNav">
+                <button class="cat-btn active" data-cat="todos">🏠 Todos</button>
+                <button class="cat-btn" data-cat="hortifruti">🥬 Hortifruti</button>
+                <button class="cat-btn" data-cat="acougue">🥩 Açougue</button>
+                <button class="cat-btn" data-cat="padaria">🥖 Padaria</button>
+                <button class="cat-btn" data-cat="mercearia">🛍️ Mercearia</button>
+                <button class="cat-btn" data-cat="laticinios">🧀 Laticínios</button>
+                <button class="cat-btn" data-cat="bebidas">🥤 Bebidas</button>
+                <button class="cat-btn" data-cat="limpeza">🧴 Limpeza</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">🎉 <span>Ofertas da semana já disponíveis</span></div>
+                <h1>Seu mercado <span class="highlight">completo</span> no Vale do Paraíba.</h1>
+                <p>Compre no Semar sem sair de casa. Frutas, carnes, mercearia e muito mais com entrega rápida e segura.</p>
+                <div class="hero-cta">
+                    <a href="#produtos" class="btn btn-primary">🛒 Ver ofertas</a>
+                </div>
+            </div>
+            <div class="hero-benefits">
+                <div class="benefit"><div class="ico">🚚</div><div><strong>Entrega Rápida</strong><span>Todo o Vale do Paraíba</span></div></div>
+                <div class="benefit"><div class="ico">💳</div><div><strong>Pague como quiser</strong><span>Pix, cartão ou dinheiro</span></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section class="section" id="produtos">
+        <div class="section-head">
+            <div>
+                <h2 id="productsTitle">Ofertas da semana</h2>
+                <p id="productsSub">Os melhores preços para você economizar</p>
+            </div>
+            <a href="#" class="see-all" id="seeAllBtn">Ver todos →</a>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <div class="logo-mark">S</div>
+                    <div class="logo-text"><strong>Semar</strong><span>Supermercados</span></div>
+                </div>
+                <p>Semar Supermercados: seu mercado completo no Vale do Paraíba. Compre online e receba em casa com rapidez e segurança.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Institucional</h4>
+                <a href="#">Sobre nós</a>
+                <a href="#">Nossa loja</a>
+                <a href="#">Trabalhe conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Ajuda</h4>
+                <a href="#">Central de atendimento</a>
+                <a href="#">Formas de pagamento</a>
+                <a href="#">Entrega e frete</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>📍 Av. Fictícia, 1000 - Centro<br>Taubaté - SP</p>
+                <p>📞 Loja: <a href="tel:+551236353567">(12) 3635-3567</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Semar Supermercados. Todos os direitos reservados.</span>
+        </div>
+    </footer>
+
+    <!-- CARRINHO LATERAL -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-head">
+            <h3>🛒 Seu carrinho</h3>
+            <button class="close" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-foot">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                Finalizar pelo WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- MODAL DE LOGIN/CADASTRO -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="fecharLogin()">✕</button>
+            <div class="auth-header">
+                <button id="tabLoginBtn" class="active" onclick="mudarAba('login')">Entrar</button>
+                <button id="tabRegisterBtn" onclick="mudarAba('register')">Criar Conta</button>
+            </div>
+
+            <!-- Formulário de Login -->
+            <form id="formLogin" onsubmit="fazerLogin(event)">
+                <h3>Bem-vindo de volta!</h3>
+                <div class="input-group">
+                    <label>E-mail</label>
+                    <input type="email" id="loginEmail" required placeholder="seu@email.com">
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" id="loginPassword" required placeholder="Sua senha">
+                </div>
+                <div id="loginError" class="error-msg"></div>
+                <button type="submit" class="btn-submit">Entrar</button>
+            </form>
+
+            <!-- Formulário de Cadastro -->
+            <form id="formRegister" style="display: none;" onsubmit="fazerCadastro(event)">
+                <h3>Crie sua conta</h3>
+                <div class="input-group">
+                    <label>Nome completo</label>
+                    <input type="text" id="regName" required placeholder="Seu nome">
+                </div>
+                <div class="input-group">
+                    <label>E-mail</label>
+                    <input type="email" id="regEmail" required placeholder="seu@email.com">
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" id="regPassword" required placeholder="Crie uma senha forte">
+                </div>
+                <div id="regError" class="error-msg"></div>
+                <button type="submit" class="btn-submit">Cadastrar</button>
+            </form>
+
+            <!-- Área Logada (Perfil) -->
+            <div id="userProfile" style="display: none;">
+                <h3 style="text-align: center; margin-bottom: 20px;">Olá, <span id="profileName" style="color: var(--red-700);"></span>!</h3>
+                <p style="text-align: center; color: var(--gray-500); margin-bottom: 20px;">Você está logado no Semar.</p>
+                <button class="btn-submit" style="background: var(--gray-500);" onclick="fazerLogout()">Sair da Conta</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast-wrap" id="toastWrap"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
