@@ -1,8 +1,8 @@
-
 /* =========================================================
    CONFIGURAÇÕES E PRODUTOS (50)
    ========================================================= */
-const WHATSAPP_NUMBER = '5512999999999';
+// Número atualizado para 12 99769-0407
+const WHATSAPP_NUMBER = '5512997690407';
 
 const CATEGORIES = [
     { id:'hortifruti', name:'Hortifruti', emoji:'🥬', desc:'Frutas e legumes' },
@@ -14,57 +14,58 @@ const CATEGORIES = [
     { id:'limpeza',    name:'Limpeza',    emoji:'🧴', desc:'Sabão e detergente' }
 ];
 
+// Todos apontando para BABA.png por enquanto
 const PRODUCTS = [
-    { id:1,  cat:'hortifruti', name:'Maçã Gala', emoji:'🍎', price:9.90, old:12.90, unit:'kg', img:'foto1.png', tag:'promo' },
-    { id:2,  cat:'hortifruti', name:'Banana Prata', emoji:'🍌', price:5.99, old:null, unit:'kg', img:'foto2.png', tag:null },
-    { id:3,  cat:'hortifruti', name:'Laranja Pera', emoji:'🍊', price:4.50, old:null, unit:'kg', img:'foto3.png', tag:null },
-    { id:4,  cat:'hortifruti', name:'Uva Rubi', emoji:'🍇', price:8.90, old:10.50, unit:'kg', img:'foto4.png', tag:'promo' },
-    { id:5,  cat:'hortifruti', name:'Morango Bandeja', emoji:'🍓', price:7.90, old:null, unit:'un', img:'foto5.png', tag:null },
-    { id:6,  cat:'hortifruti', name:'Abacaxi Pérola', emoji:'🍍', price:6.99, old:null, unit:'un', img:'foto6.png', tag:null },
-    { id:7,  cat:'hortifruti', name:'Coco Seco', emoji:'🥥', price:4.99, old:null, unit:'un', img:'foto7.png', tag:null },
-    { id:8,  cat:'hortifruti', name:'Manga Palmer', emoji:'🥭', price:5.49, old:null, unit:'kg', img:'foto8.png', tag:null },
-    { id:9,  cat:'hortifruti', name:'Pêssego', emoji:'🍑', price:12.90, old:null, unit:'kg', img:'foto9.png', tag:null },
-    { id:10, cat:'hortifruti', name:'Tomate Italiano', emoji:'🍅', price:7.90, old:9.50, unit:'kg', img:'foto10.png', tag:'promo' },
-    { id:11, cat:'acougue', name:'Frango Inteiro', emoji:'🍗', price:12.90, old:15.90, unit:'kg', img:'foto11.png', tag:'promo' },
-    { id:12, cat:'acougue', name:'Costela Bovina', emoji:'🍖', price:34.90, old:null, unit:'kg', img:'foto12.png', tag:null },
-    { id:13, cat:'acougue', name:'Picanha Premium', emoji:'🥩', price:79.90, old:89.90, unit:'kg', img:'foto13.png', tag:'promo' },
-    { id:14, cat:'acougue', name:'Bacon em Fatias', emoji:'🥓', price:24.90, old:null, unit:'kg', img:'foto14.png', tag:null },
-    { id:15, cat:'acougue', name:'Linguiça Toscana', emoji:'🌭', price:21.90, old:null, unit:'kg', img:'foto15.png', tag:null },
-    { id:16, cat:'acougue', name:'Filé de Tilápia', emoji:'🐟', price:39.90, old:null, unit:'kg', img:'foto16.png', tag:null },
-    { id:17, cat:'acougue', name:'Camarão Médio', emoji:'🦐', price:59.90, old:null, unit:'kg', img:'foto17.png', tag:'new' },
-    { id:18, cat:'acougue', name:'Coxa de Frango', emoji:'🍗', price:11.90, old:null, unit:'kg', img:'foto18.png', tag:null },
-    { id:19, cat:'acougue', name:'Carne Moída', emoji:'🥩', price:29.90, old:null, unit:'kg', img:'foto19.png', tag:null },
-    { id:20, cat:'acougue', name:'Bife de Alcatra', emoji:'🥩', price:49.90, old:59.90, unit:'kg', img:'foto20.png', tag:'promo' },
-    { id:21, cat:'padaria', name:'Pão de Forma', emoji:'🍞', price:7.29, old:null, unit:'un', img:'foto21.png', tag:null },
-    { id:22, cat:'padaria', name:'Pão Francês', emoji:'🥖', price:14.90, old:null, unit:'kg', img:'foto22.png', tag:null },
-    { id:23, cat:'padaria', name:'Croissant', emoji:'🥐', price:8.50, old:null, unit:'un', img:'foto23.png', tag:'new' },
-    { id:24, cat:'padaria', name:'Bolo de Chocolate', emoji:'🎂', price:29.90, old:null, unit:'un', img:'foto24.png', tag:null },
-    { id:25, cat:'padaria', name:'Biscoito Recheado', emoji:'🍪', price:2.99, old:null, unit:'un', img:'foto25.png', tag:null },
-    { id:26, cat:'padaria', name:'Rosquinha de Coco', emoji:'🍩', price:4.50, old:null, unit:'un', img:'foto26.png', tag:null },
-    { id:27, cat:'padaria', name:'Sonho de Creme', emoji:'🥯', price:5.00, old:null, unit:'un', img:'foto27.png', tag:null },
-    { id:28, cat:'padaria', name:'Torta de Frango', emoji:'🥧', price:15.90, old:null, unit:'un', img:'foto28.png', tag:null },
-    { id:29, cat:'padaria', name:'Pão de Queijo', emoji:'🧀', price:12.90, old:null, unit:'kg', img:'foto29.png', tag:null },
-    { id:30, cat:'padaria', name:'Torrada Integral', emoji:'🍞', price:6.49, old:null, unit:'un', img:'foto30.png', tag:null },
-    { id:31, cat:'mercearia', name:'Arroz Tipo 1 5kg', emoji:'🍚', price:24.90, old:29.90, unit:'un', img:'foto31.png', tag:'promo' },
-    { id:32, cat:'mercearia', name:'Feijão Carioca 1kg', emoji:'🫘', price:7.49, old:8.99, unit:'un', img:'foto32.png', tag:'promo' },
-    { id:33, cat:'mercearia', name:'Macarrão Espaguete', emoji:'🍝', price:3.99, old:null, unit:'un', img:'foto33.png', tag:null },
-    { id:34, cat:'mercearia', name:'Molho de Tomate', emoji:'🥫', price:2.79, old:null, unit:'un', img:'foto34.png', tag:null },
-    { id:35, cat:'mercearia', name:'Sal Refinado 1kg', emoji:'🧂', price:2.49, old:null, unit:'un', img:'foto35.png', tag:null },
-    { id:36, cat:'mercearia', name:'Açúcar Refinado', emoji:'🍬', price:4.49, old:null, unit:'un', img:'foto36.png', tag:null },
-    { id:37, cat:'mercearia', name:'Café Torrado 500g', emoji:'☕', price:16.90, old:19.90, unit:'un', img:'foto37.png', tag:'promo' },
-    { id:38, cat:'mercearia', name:'Óleo de Soja 900ml', emoji:'🫗', price:6.79, old:7.99, unit:'un', img:'foto38.png', tag:'promo' },
-    { id:39, cat:'laticinios', name:'Leite Integral 1L', emoji:'🥛', price:4.99, old:5.99, unit:'un', img:'foto39.png', tag:'promo' },
-    { id:40, cat:'laticinios', name:'Queijo Mussarela', emoji:'🧀', price:39.90, old:null, unit:'kg', img:'foto40.png', tag:null },
-    { id:41, cat:'laticinios', name:'Ovos Brancos Dúzia', emoji:'🥚', price:9.90, old:null, unit:'dz', img:'foto41.png', tag:null },
-    { id:42, cat:'laticinios', name:'Manteiga 200g', emoji:'🧈', price:12.90, old:null, unit:'un', img:'foto42.png', tag:null },
-    { id:43, cat:'bebidas', name:'Refrigerante Cola 2L', emoji:'🥤', price:8.99, old:null, unit:'un', img:'foto43.png', tag:null },
-    { id:44, cat:'bebidas', name:'Cerveja Lata 350ml', emoji:'🍺', price:3.99, old:4.49, unit:'un', img:'foto44.png', tag:'promo' },
-    { id:45, cat:'bebidas', name:'Vinho Tinto Seco', emoji:'🍷', price:34.90, old:45.00, unit:'un', img:'foto45.png', tag:'promo' },
-    { id:46, cat:'bebidas', name:'Água Mineral 1,5L', emoji:'💧', price:2.49, old:null, unit:'un', img:'foto46.png', tag:null },
-    { id:47, cat:'bebidas', name:'Suco de Uva 1L', emoji:'🧃', price:7.49, old:null, unit:'un', img:'foto47.png', tag:null },
-    { id:48, cat:'limpeza', name:'Detergente 500ml', emoji:'🧴', price:2.49, old:3.29, unit:'un', img:'foto48.png', tag:'promo' },
-    { id:49, cat:'limpeza', name:'Sabão em Pó 1kg', emoji:'🧺', price:12.90, old:null, unit:'un', img:'foto49.png', tag:null },
-    { id:50, cat:'limpeza', name:'Papel Higiênico 12un', emoji:'🧻', price:18.90, old:null, unit:'un', img:'foto50.png', tag:null }
+    { id:1,  cat:'hortifruti', name:'Maçã Gala', emoji:'🍎', price:9.90, old:12.90, unit:'kg', img:'BABA.png', tag:'promo' },
+    { id:2,  cat:'hortifruti', name:'Banana Prata', emoji:'🍌', price:5.99, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:3,  cat:'hortifruti', name:'Laranja Pera', emoji:'🍊', price:4.50, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:4,  cat:'hortifruti', name:'Uva Rubi', emoji:'🍇', price:8.90, old:10.50, unit:'kg', img:'BABA.png', tag:'promo' },
+    { id:5,  cat:'hortifruti', name:'Morango Bandeja', emoji:'🍓', price:7.90, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:6,  cat:'hortifruti', name:'Abacaxi Pérola', emoji:'🍍', price:6.99, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:7,  cat:'hortifruti', name:'Coco Seco', emoji:'🥥', price:4.99, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:8,  cat:'hortifruti', name:'Manga Palmer', emoji:'🥭', price:5.49, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:9,  cat:'hortifruti', name:'Pêssego', emoji:'🍑', price:12.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:10, cat:'hortifruti', name:'Tomate Italiano', emoji:'🍅', price:7.90, old:9.50, unit:'kg', img:'BABA.png', tag:'promo' },
+    { id:11, cat:'acougue', name:'Frango Inteiro', emoji:'🍗', price:12.90, old:15.90, unit:'kg', img:'BABA.png', tag:'promo' },
+    { id:12, cat:'acougue', name:'Costela Bovina', emoji:'🍖', price:34.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:13, cat:'acougue', name:'Picanha Premium', emoji:'🥩', price:79.90, old:89.90, unit:'kg', img:'BABA.png', tag:'promo' },
+    { id:14, cat:'acougue', name:'Bacon em Fatias', emoji:'🥓', price:24.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:15, cat:'acougue', name:'Linguiça Toscana', emoji:'🌭', price:21.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:16, cat:'acougue', name:'Filé de Tilápia', emoji:'🐟', price:39.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:17, cat:'acougue', name:'Camarão Médio', emoji:'🦐', price:59.90, old:null, unit:'kg', img:'BABA.png', tag:'new' },
+    { id:18, cat:'acougue', name:'Coxa de Frango', emoji:'🍗', price:11.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:19, cat:'acougue', name:'Carne Moída', emoji:'🥩', price:29.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:20, cat:'acougue', name:'Bife de Alcatra', emoji:'🥩', price:49.90, old:59.90, unit:'kg', img:'BABA.png', tag:'promo' },
+    { id:21, cat:'padaria', name:'Pão de Forma', emoji:'🍞', price:7.29, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:22, cat:'padaria', name:'Pão Francês', emoji:'🥖', price:14.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:23, cat:'padaria', name:'Croissant', emoji:'🥐', price:8.50, old:null, unit:'un', img:'BABA.png', tag:'new' },
+    { id:24, cat:'padaria', name:'Bolo de Chocolate', emoji:'🎂', price:29.90, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:25, cat:'padaria', name:'Biscoito Recheado', emoji:'🍪', price:2.99, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:26, cat:'padaria', name:'Rosquinha de Coco', emoji:'🍩', price:4.50, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:27, cat:'padaria', name:'Sonho de Creme', emoji:'🥯', price:5.00, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:28, cat:'padaria', name:'Torta de Frango', emoji:'🥧', price:15.90, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:29, cat:'padaria', name:'Pão de Queijo', emoji:'🧀', price:12.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:30, cat:'padaria', name:'Torrada Integral', emoji:'🍞', price:6.49, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:31, cat:'mercearia', name:'Arroz Tipo 1 5kg', emoji:'🍚', price:24.90, old:29.90, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:32, cat:'mercearia', name:'Feijão Carioca 1kg', emoji:'🫘', price:7.49, old:8.99, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:33, cat:'mercearia', name:'Macarrão Espaguete', emoji:'🍝', price:3.99, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:34, cat:'mercearia', name:'Molho de Tomate', emoji:'🥫', price:2.79, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:35, cat:'mercearia', name:'Sal Refinado 1kg', emoji:'🧂', price:2.49, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:36, cat:'mercearia', name:'Açúcar Refinado', emoji:'🍬', price:4.49, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:37, cat:'mercearia', name:'Café Torrado 500g', emoji:'☕', price:16.90, old:19.90, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:38, cat:'mercearia', name:'Óleo de Soja 900ml', emoji:'🫗', price:6.79, old:7.99, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:39, cat:'laticinios', name:'Leite Integral 1L', emoji:'🥛', price:4.99, old:5.99, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:40, cat:'laticinios', name:'Queijo Mussarela', emoji:'🧀', price:39.90, old:null, unit:'kg', img:'BABA.png', tag:null },
+    { id:41, cat:'laticinios', name:'Ovos Brancos Dúzia', emoji:'🥚', price:9.90, old:null, unit:'dz', img:'BABA.png', tag:null },
+    { id:42, cat:'laticinios', name:'Manteiga 200g', emoji:'🧈', price:12.90, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:43, cat:'bebidas', name:'Refrigerante Cola 2L', emoji:'🥤', price:8.99, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:44, cat:'bebidas', name:'Cerveja Lata 350ml', emoji:'🍺', price:3.99, old:4.49, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:45, cat:'bebidas', name:'Vinho Tinto Seco', emoji:'🍷', price:34.90, old:45.00, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:46, cat:'bebidas', name:'Água Mineral 1,5L', emoji:'💧', price:2.49, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:47, cat:'bebidas', name:'Suco de Uva 1L', emoji:'🧃', price:7.49, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:48, cat:'limpeza', name:'Detergente 500ml', emoji:'🧴', price:2.49, old:3.29, unit:'un', img:'BABA.png', tag:'promo' },
+    { id:49, cat:'limpeza', name:'Sabão em Pó 1kg', emoji:'🧺', price:12.90, old:null, unit:'un', img:'BABA.png', tag:null },
+    { id:50, cat:'limpeza', name:'Papel Higiênico 12un', emoji:'🧻', price:18.90, old:null, unit:'un', img:'BABA.png', tag:null }
 ];
 
 /* =========================================================
@@ -256,6 +257,8 @@ $('#checkoutBtn').addEventListener('click', () => {
         msg += `${idx+1}. ${i.qty}x ${i.name} (${i.unit}) = ${fmt(i.price*i.qty)}\n`;
     });
     msg += `\n*Total: ${fmt(cartTotal())}*\n\n📍 *Endereço de entrega:*\n(nome, rua, número, bairro)\n\n💳 *Forma de pagamento:*\n(Pix, cartão ou dinheiro)`;
+    
+    // Envia para o seu número
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
 });
 
@@ -270,14 +273,12 @@ function abrirLogin() {
     $('#authModal').classList.add('show');
     const user = getLoggedUser();
     if(user) {
-        // Se já estiver logado, mostra o perfil
         $('#formLogin').style.display = 'none';
         $('#formRegister').style.display = 'none';
         $('#userProfile').style.display = 'block';
         $('#profileName').textContent = user.name;
-        $('.auth-header').style.display = 'none'; // Esconde as abas
+        $('.auth-header').style.display = 'none';
     } else {
-        // Se não, mostra o login
         $('#formLogin').style.display = 'block';
         $('#formRegister').style.display = 'none';
         $('#userProfile').style.display = 'none';
@@ -316,11 +317,8 @@ function fazerCadastro(e) {
         return;
     }
 
-    // Salva o novo usuário
     users.push({ name, email, pass });
     saveUsers(users);
-
-    // Já loga ele automaticamente
     localStorage.setItem('semar_logged_user', JSON.stringify({ name, email }));
     atualizarUIUsuario();
     fecharLogin();
@@ -357,7 +355,7 @@ function atualizarUIUsuario() {
     const user = getLoggedUser();
     const display = $('#userNameDisplay');
     if(user) {
-        display.textContent = user.name.split(' ')[0]; // Mostra só o primeiro nome
+        display.textContent = user.name.split(' ')[0];
         display.style.color = 'var(--red-700)';
     } else {
         display.textContent = 'Entrar';
