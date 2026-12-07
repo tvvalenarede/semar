@@ -1,4 +1,3 @@
-
 :root{
     --red-900:#990000;
     --red-700:#cc0000;
@@ -62,9 +61,11 @@ header{background:#fff;position:sticky;top:0;z-index:900;box-shadow:var(--shadow
 .search-clear.show{display:flex}
 
 .header-actions{display:flex;align-items:center;gap:14px}
-.icon-btn{display:flex;align-items:center;background:var(--gray-100);padding:0 16px;height:48px;border-radius:12px;color:var(--gray-700);transition:.2s;border:1px solid var(--gray-200)}
+.icon-btn{display:flex;align-items:center;background:var(--gray-100);padding:0 16px;height:48px;border-radius:12px;color:var(--gray-700);transition:.2s;border:1px solid var(--gray-200);white-space:nowrap;}
+.icon-btn span#userNameDisplay { font-size: 0.9rem; font-weight: 700; margin-left: 8px; }
 .icon-btn:hover{background:var(--gray-200)}
-.cart-btn{background:linear-gradient(135deg,var(--red-700),var(--red-900));color:#fff;position:relative;padding:0 20px;height:48px;border-radius:12px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;box-shadow:0 4px 14px rgba(204,0,0,.3);transition:.2s}
+
+.cart-btn{background:linear-gradient(135deg,var(--red-700),var(--red-900));color:#fff;position:relative;padding:0 20px;height:48px;border-radius:12px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;box-shadow:0 4px 14px rgba(204,0,0,.3);transition:.2s;white-space:nowrap;}
 .cart-btn:hover{transform:translateY(-2px)}
 .cart-count{position:absolute;top:-6px;right:-6px;background:var(--yellow-500);color:var(--gray-900);min-width:22px;height:22px;border-radius:999px;font-size:.75rem;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid #fff;transform:scale(0);transition:.25s}
 .cart-count.show{transform:scale(1)}
@@ -188,6 +189,7 @@ footer{background:var(--blue-900);color:#fff;margin-top:80px;padding:56px 0 0}
 .toast{background:var(--gray-900);color:#fff;padding:14px 22px;border-radius:12px;font-size:.9rem;font-weight:600;display:flex;align-items:center;gap:10px;box-shadow:var(--shadow-lg);animation:slideUp .3s;pointer-events:auto;border-left:4px solid var(--red-500)}
 @keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 
+/* RESPONSIVIDADE */
 @media (max-width:1024px){
     .hero-inner{grid-template-columns:1fr;padding:40px 28px}
     .hero h1{font-size:2.1rem}
@@ -196,9 +198,13 @@ footer{background:var(--blue-900);color:#fff;margin-top:80px;padding:56px 0 0}
 @media (max-width:768px){
     .header-main{grid-template-columns:1fr auto;gap:12px}
     .search{grid-column:1/-1;order:3;margin-top:4px}
-    .cart-btn span.label{display:none}
-    .cart-btn{padding:0 14px}
-    .icon-btn span#userNameDisplay{display:none}
+    
+    /* Ajustes para o celular para caber o botão Entrar e o Carrinho */
+    .cart-btn span.label{display:none} /* Esconde a palavra Carrinho, deixa só o ícone */
+    .cart-btn{padding:0 14px; height: 44px;}
+    .icon-btn{padding:0 12px; height: 44px;}
+    .icon-btn span#userNameDisplay{font-size: 0.85rem; margin-left: 4px;} /* Mantém o "Entrar" visível */
+    
     .hero h1{font-size:1.7rem}
     .hero-benefits{grid-template-columns:1fr}
     .product-grid{grid-template-columns:repeat(2,1fr);gap:14px}
