@@ -1,131 +1,241 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Supermercados Semar — Vale do Paraíba/SP</title>
-<meta name="description" content="Supermercados Semar no Vale do Paraíba. Escolha sua cidade, compre online e receba em casa com entrega rápida.">
-<meta name="theme-color" content="#d71920">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23d71920'/%3E%3Ctext x='50' y='70' font-family='Arial' font-size='58' font-weight='bold' fill='%23ffd200' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semar Supermercados - Vale do Paraíba</title>
+    <meta name="description" content="Semar Supermercados. Compre online com entrega rápida em todo o Vale do Paraíba.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- ===== TOPO ===== -->
-<div class="top"><div class="in">
-  <span>Você está navegando em: <b id="addr">Vale do Paraíba — SP</b></span>
-  <span><a href="#horarios">🕒 Horários</a> &nbsp; 📞 <span id="ph"></span></span>
-</div></div>
+    <!-- BANNER ANIMADO (GIF) DA LOJA -->
+    <a href="https://wa.me/5512997690407?text=Ol%C3%A1%21%20Vim%20pelo%20site%20do%20Semar%20e%20gostaria%20de%20fazer%20um%20pedido" 
+       target="_blank" 
+       rel="noopener" 
+       class="store-banner" 
+       aria-label="Semar Supermercados - Pedir agora pelo WhatsApp">
+        <img 
+            src="e0984e0da683431c1215666ca6ea838693531174d3e4e72a18bcbf38afb61e51.gif" 
+            alt="Semar Supermercados - As melhores ofertas do Vale do Paraíba - Pedir agora"
+            class="store-banner-gif"
+        >
+    </a>
 
-<!-- ===== BARRA DE CIDADES ===== -->
-<div class="citybar">
-  <div class="in">
-    <button class="citybtn" onclick="cidades()">📍 <b>Escolha sua cidade</b> <small>Vale do Paraíba</small></button>
-    <div class="citychips" id="citychips"></div>
-  </div>
-</div>
+    <!-- TOP BAR E CIDADES -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div>🚚 <strong>Entrega em todo Vale do Paraíba</strong> · Pedidos pelo WhatsApp</div>
+            <div class="topbar-right">
+                <a href="https://wa.me/5512997690407" target="_blank">🛒 <span class="hide-mobile">Pedidos: (12) 99769-0407</span></a>
+                <a href="tel:+5512997690407">📞 <span class="hide-mobile">Loja: (12) 99769-0407</span></a>
+            </div>
+        </div>
+    </div>
 
-<!-- ===== HEADER ===== -->
-<header class="hd">
- <div class="hm">
-  <a class="logo" href="./"><span class="lm">S</span><span class="lt"><small>Supermercados</small><b>SEMAR</b></span></a>
-  <form class="sr" onsubmit="return busca(event)"><input id="q" type="search" placeholder="Busque pelo produto" autocomplete="off" oninput="V.q=this.value;grid()"><button aria-label="Buscar">🔍</button></form>
-  <button class="zap" onclick="zap()" aria-label="Compre direto pelo WhatsApp"><b>💬 Compre direto pelo WhatsApp</b><small>Escolha os produtos e finalize em 1 minuto</small></button>
-  <div class="ab">
-    <button class="ib" onclick="conta()">👤 <span id="accl">Entrar</span></button>
-    <button class="ib" onclick="dr(1)" aria-label="Carrinho">🛒<span class="cc" id="cc">0</span></button>
-  </div>
- </div>
- <nav class="nv"><div class="in" id="nav"></div></nav>
-</header>
+    <!-- BARRA DE CIDADES -->
+    <div class="cities-bar">
+        <div class="cities-inner">
+            <a href="#">📍 São José dos Campos</a>
+            <a href="#">📍 Taubaté</a>
+            <a href="#">📍 Jacareí</a>
+            <a href="#">📍 Pindamonhangaba</a>
+            <a href="#">📍 Guaratinguetá</a>
+            <a href="#">📍 Lorena</a>
+            <a href="#">📍 Cruzeiro</a>
+            <a href="#">📍 Aparecida</a>
+            <a href="#">📍 Cachoeira Paulista</a>
+            <a href="#">📍 Campos do Jordão</a>
+            <a href="#">📍 Caçapava</a>
+            <a href="#">📍 Tremembé</a>
+        </div>
+    </div>
 
-<!-- ===== BANNER ===== -->
-<a class="gif-banner" href="#vitrine" aria-label="Ir para os produtos — Supermercados Semar">
-  <img id="banner"
-       alt="Supermercados Semar — ofertas da semana (clique para ver os produtos)"
-       decoding="async"
-       fetchpriority="high">
-</a>
+    <!-- HEADER -->
+    <header>
+        <div class="header-main">
+            <a href="#" class="logo">
+                <div class="logo-mark">S</div>
+                <div class="logo-text">
+                    <strong>Semar</strong>
+                    <span>Supermercados</span>
+                </div>
+            </a>
 
-<!-- ===== HERO ===== -->
-<section class="hero" id="hero">
- <div class="sl s0 on"><div><span class="tag">Bem-vindo</span><h1>Supermercados Semar</h1><p>Compre online e receba em casa em todo o Vale do Paraíba.</p><a class="btn" href="#vitrine">Ver produtos</a></div></div>
- <div class="sl s1"><div><span class="tag">Ofertas da semana</span><h2>Preços especiais em vários produtos</h2><p>Válidos enquanto durarem os estoques.</p><a class="btn" href="#vitrine" onclick="cat('promo')">Aproveitar agora</a></div></div>
- <div class="sl s2"><div><span class="tag">Entrega</span><h2>Entregamos na sua cidade</h2><p id="entr"></p><a class="btn" href="#lojas">Ver lojas</a></div></div>
- <div class="dots"><i class="on"></i><i></i><i></i></div>
-</section>
+            <div class="search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                <input type="text" id="searchInput" placeholder="Buscar arroz, feijão, carnes..." autocomplete="off">
+                <button type="button" id="searchClear" class="search-clear" title="Limpar busca">✕</button>
+            </div>
 
-<!-- ===== VITRINE ===== -->
-<section class="sec" id="vitrine"><div class="in">
- <div class="sh"><h2 id="vt">Todos os produtos</h2><select id="so" onchange="V.s=this.value;grid()"><option value="">Ordenar</option><option value="a">Menor preço</option><option value="d">Maior preço</option><option value="n">Nome (A-Z)</option></select></div>
- <div class="gr" id="gr"></div>
-</div></section>
+            <div class="header-actions">
+                <button class="icon-btn" id="loginBtn" onclick="abrirLogin()">
+                    <span style="font-size: 1.2rem;">👤</span>
+                    <span id="userNameDisplay">Entrar</span>
+                </button>
 
-<!-- ===== LOJAS DO VALE ===== -->
-<section class="sec" id="lojas"><div class="in">
- <div class="sh">
-   <div><h2>📍 Lojas Semar no Vale do Paraíba</h2><p>Escolha a cidade e acesse a loja mais próxima de você</p></div>
-   <button class="sec2" style="width:auto;padding:9px 16px" onclick="cidades()">Ver todas as cidades</button>
- </div>
- <div class="lj" id="lj"></div>
-</div></section>
+                <button class="cart-btn" id="openCart">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="label">Carrinho</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
 
-<!-- ===== GALERIA 1 ===== -->
-<section class="sec"><div class="in">
- <div class="sh"><div><h2>📸 Conheça nossas lojas</h2><p>Um espaço preparado com carinho para você</p></div></div>
- <div class="pg" id="g1"></div>
-</div></section>
+        <nav class="nav-cats">
+            <div class="nav-cats-inner" id="catNav">
+                <button class="cat-btn active" data-cat="todos">🏠 Todos</button>
+                <button class="cat-btn" data-cat="hortifruti">🥬 Hortifruti</button>
+                <button class="cat-btn" data-cat="acougue">🥩 Açougue</button>
+                <button class="cat-btn" data-cat="padaria">🥖 Padaria</button>
+                <button class="cat-btn" data-cat="mercearia">🛍️ Mercearia</button>
+                <button class="cat-btn" data-cat="laticinios">🧀 Laticínios</button>
+                <button class="cat-btn" data-cat="bebidas">🥤 Bebidas</button>
+                <button class="cat-btn" data-cat="limpeza">🧴 Limpeza</button>
+            </div>
+        </nav>
+    </header>
 
-<!-- ===== PROMO ===== -->
-<section class="sec"><div class="in"><div class="promo">
- <div><h3>🔥 Combo churrasco com 25% OFF</h3><p>Leve carvão, linguiça, pão de alho e refrigerante.</p></div>
- <a class="btn" href="#vitrine" onclick="cat('promo')">Aproveitar agora</a>
-</div></div></section>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">🎉 <span>Ofertas da semana já disponíveis</span></div>
+                <h1>Seu mercado <span class="highlight">completo</span> no Vale do Paraíba.</h1>
+                <p>Compre no Semar sem sair de casa. Frutas, carnes, mercearia e muito mais com entrega rápida e segura.</p>
+                <div class="hero-cta">
+                    <a href="#produtos" class="btn btn-primary">🛒 Ver ofertas</a>
+                </div>
+            </div>
+            <div class="hero-benefits">
+                <div class="benefit"><div class="ico">🚚</div><div><strong>Entrega Rápida</strong><span>Todo o Vale do Paraíba</span></div></div>
+                <div class="benefit"><div class="ico">💳</div><div><strong>Pague como quiser</strong><span>Pix, cartão ou dinheiro</span></div></div>
+            </div>
+        </div>
+    </section>
 
-<!-- ===== GALERIA 2 ===== -->
-<section class="sec"><div class="in">
- <div class="sh"><div><h2>🛒 Ambiente e qualidade</h2><p>Produtos frescos e atendimento de confiança</p></div></div>
- <div class="pg" id="g2"></div>
-</div></section>
+    <!-- PRODUTOS -->
+    <section class="section" id="produtos">
+        <div class="section-head">
+            <div>
+                <h2 id="productsTitle">Ofertas da semana</h2>
+                <p id="productsSub">Os melhores preços para você economizar</p>
+            </div>
+            <a href="#" class="see-all" id="seeAllBtn">Ver todos →</a>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+    </section>
 
-<!-- ===== VISITE-NOS ===== -->
-<section class="sec"><div class="in"><div class="ft">
- <img id="rr5" alt="Venha conhecer o Semar">
- <div>
-   <span class="tag" style="background:#fee2e2;color:#b0161c;width:fit-content">🏪 Visite-nos</span>
-   <h3>Venha conhecer o Semar de pertinho</h3>
-   <p>Estamos em diversas cidades do Vale do Paraíba, prontos para atender você com produtos de qualidade, preços justos e muito carinho.</p>
-   <div><a class="btn" id="wa2" target="_blank" rel="noopener" style="background:var(--r);color:#fff">💬 Falar no WhatsApp</a></div>
- </div>
-</div></div></section>
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <div class="logo-mark">S</div>
+                    <div class="logo-text"><strong>Semar</strong><span>Supermercados</span></div>
+                </div>
+                <p>Semar Supermercados: seu mercado completo no Vale do Paraíba. Compre online e receba em casa com rapidez e segurança.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Institucional</h4>
+                <a href="#">Sobre nós</a>
+                <a href="#">Nossa loja</a>
+                <a href="#">Trabalhe conosco</a>
+            </div>
+            <div class="footer-col">
+                <h4>Ajuda</h4>
+                <a href="#">Central de atendimento</a>
+                <a href="#">Formas de pagamento</a>
+                <a href="#">Entrega e frete</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contato</h4>
+                <p>📍 Av. Fictícia, 1000 - Centro<br>Taubaté - SP</p>
+                <p>📞 Loja: <a href="tel:+5512997690407">(12) 99769-0407</a></p>
+                <p>🛒 Pedidos: <a href="https://wa.me/5512997690407" target="_blank">(12) 99769-0407</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Semar Supermercados. Todos os direitos reservados.</span>
+        </div>
+    </footer>
 
-<!-- ===== NEWSLETTER ===== -->
-<section class="nl"><div class="in">
- <div style="flex:1"><h2 style="font-size:20px">Aproveite as nossas promoções!</h2><p style="font-size:13px;opacity:.85">Cadastre seu e-mail e receba ofertas exclusivas.</p></div>
- <form onsubmit="return news(event)"><input type="email" id="ne" placeholder="Digite o seu e-mail" required><button>QUERO RECEBER</button></form>
-</div></section>
+    <!-- CARRINHO LATERAL -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-head">
+            <h3>🛒 Seu carrinho</h3>
+            <button class="close" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-foot">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                Finalizar pelo WhatsApp
+            </button>
+        </div>
+    </aside>
 
-<!-- ===== FOOTER ===== -->
-<footer id="contato">
- <div class="in">
-  <div class="fs"><h3>Atendimento</h3><div class="fl"><span id="f0"></span><span id="f1"></span><a id="f2" target="_blank" rel="noopener"></a><a id="f3"></a></div></div>
-  <div class="fs" id="horarios"><h3>Horários de atendimento</h3><div class="fl"><span>🕒 Segunda a Sábado: 6h às 21h</span><span>🕒 Domingo: 6h às 20h</span></div></div>
-  <div class="fs"><h3>Siga nossas redes sociais</h3><div class="fl"><a id="fig" target="_blank" rel="noopener"></a><a id="ffb" target="_blank" rel="noopener"></a></div></div>
- </div>
- <div class="fb"><div class="in"><span>© <span id="yr"></span> Supermercados Semar — Vale do Paraíba/SP</span><span id="cnpj"></span></div></div>
-</footer>
+    <!-- MODAL DE LOGIN/CADASTRO -->
+    <div class="modal" id="authModal">
+        <div class="modal-content">
+            <button class="close-modal" onclick="fecharLogin()">✕</button>
+            <div class="auth-header">
+                <button id="tabLoginBtn" class="active" onclick="mudarAba('login')">Entrar</button>
+                <button id="tabRegisterBtn" onclick="mudarAba('register')">Criar Conta</button>
+            </div>
 
-<a class="wa" id="waf" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-<div class="ov" id="ov" onclick="dr(0)"></div>
-<aside class="dr" id="dr"><div class="dh"><span>🛒 Meu carrinho</span><button onclick="dr(0)" style="font-size:22px">✕</button></div><div class="db" id="cb"></div><div class="df" id="cf"></div></aside>
-<div class="mo" id="mo" onclick="if(event.target==this)cm()"><div class="box" id="mb"></div></div>
-<div class="ts" id="ts"></div>
+            <form id="formLogin" onsubmit="fazerLogin(event)">
+                <h3>Bem-vindo de volta!</h3>
+                <div class="input-group">
+                    <label>E-mail</label>
+                    <input type="email" id="loginEmail" required placeholder="seu@email.com">
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" id="loginPassword" required placeholder="Sua senha">
+                </div>
+                <div id="loginError" class="error-msg"></div>
+                <button type="submit" class="btn-submit">Entrar</button>
+            </form>
 
-<script src="app.js" defer></script>
+            <form id="formRegister" style="display: none;" onsubmit="fazerCadastro(event)">
+                <h3>Crie sua conta</h3>
+                <div class="input-group">
+                    <label>Nome completo</label>
+                    <input type="text" id="regName" required placeholder="Seu nome">
+                </div>
+                <div class="input-group">
+                    <label>E-mail</label>
+                    <input type="email" id="regEmail" required placeholder="seu@email.com">
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" id="regPassword" required placeholder="Crie uma senha forte">
+                </div>
+                <div id="regError" class="error-msg"></div>
+                <button type="submit" class="btn-submit">Cadastrar</button>
+            </form>
+
+            <div id="userProfile" style="display: none;">
+                <h3 style="text-align: center; margin-bottom: 20px;">Olá, <span id="profileName" style="color: var(--red-700);"></span>!</h3>
+                <p style="text-align: center; color: var(--gray-500); margin-bottom: 20px;">Você está logado no Semar.</p>
+                <button class="btn-submit" style="background: var(--gray-500);" onclick="fazerLogout()">Sair da Conta</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast-wrap" id="toastWrap"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>
