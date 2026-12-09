@@ -1,4 +1,52 @@
 /* =========================================================
+   MEDIDAS DE SEGURANÇA (ANTI-CÓPIA)
+   ========================================================= */
+// 1. Bloquear atalhos de teclado (F12, Ctrl+U, Ctrl+Shift+I, Ctrl+S, Ctrl+C fora de inputs)
+document.addEventListener('keydown', function(e) {
+    // Permite copiar e colar apenas dentro dos inputs de formulário
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+
+    // F12
+    if (e.key === 'F12') {
+        e.preventDefault();
+        return false;
+    }
+    
+    // Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+Shift+C (Ferramentas de Desenvolvedor)
+    if (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C')) {
+        e.preventDefault();
+        return false;
+    }
+
+    // Ctrl+U (Ver código fonte)
+    if (e.ctrlKey && e.key === 'u') {
+        e.preventDefault();
+        return false;
+    }
+
+    // Ctrl+S (Salvar página)
+    if (e.ctrlKey && e.key === 's') {
+        e.preventDefault();
+        return false;
+    }
+
+    // Ctrl+C (Copiar) e Ctrl+A (Selecionar Tudo)
+    if (e.ctrlKey && (e.key === 'c' || e.key === 'a')) {
+        e.preventDefault();
+        return false;
+    }
+});
+
+// 2. Bloquear arrastar imagens
+document.addEventListener('dragstart', function(e) {
+    if (e.target.nodeName.toUpperCase() === 'IMG') {
+        e.preventDefault();
+        return false;
+    }
+});
+
+
+/* =========================================================
    CONFIGURAÇÕES E PRODUTOS (50)
    ========================================================= */
 const WHATSAPP_NUMBER = '5512997690407';
