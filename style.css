@@ -20,10 +20,42 @@
     --radius:14px;
     --radius-sm:10px;
 }
+
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--gray-50);color:var(--gray-900);line-height:1.5;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+
+/* PROTEÇÃO ANTI-CÓPIA E SELEÇÃO */
+body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--gray-50);
+    color:var(--gray-900);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Permite selecionar e digitar apenas dentro dos inputs */
+input, textarea {
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+}
+
+img{
+    max-width:100%;
+    display:block;
+    -webkit-user-drag: none;
+    -khtml-user-drag: none;
+    -moz-user-drag: none;
+    -o-user-drag: none;
+    pointer-events: none; /* Bloqueia clique direito na imagem */
+}
+a { pointer-events: auto; } /* Reativa o clique nos links */
+a img { pointer-events: none; } /* A imagem em si continua protegida */
+
 a{color:inherit;text-decoration:none}
 button{font-family:inherit;cursor:pointer;border:none;background:none}
 input{font-family:inherit}
@@ -47,7 +79,6 @@ input{font-family:inherit}
 .store-banner:hover .store-banner-gif{
     transform:scale(1.015);
 }
-/* Em telas muito largas, limitamos a altura para não ficar gigante */
 @media (min-width:1600px){
     .store-banner{
         max-height:420px;
